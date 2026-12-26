@@ -62,6 +62,10 @@ if (Test-Path "$HOME\.claude\skills\clarify") { "clarify already exists - nothin
 
 Then start a new Claude Code session.
 
+### Using another AI?
+
+clarify also works as plain text. Open [SKILL.md](skills/clarify/SKILL.md), copy everything below the second `---` line, and paste it into ChatGPT, Gemini or any other AI chatbot. Then type `/clarify` and your request in the same message.
+
 The [Core pack](https://github.com/ikeawesom/core-pack) has a skill with the same name, so install either this single skill or Core, not both.
 
 ## Use
@@ -84,7 +88,9 @@ Delete the folder `~/.claude/skills/clarify`.
 
 ## Works with
 
-Claude Code. If the question tool is not available, it asks with a numbered list instead.
+Claude Code as a skill, and any AI chatbot as pasted text. If the question tool is not available, it asks with a numbered list instead.
+
+Checked by hand in December 2026: ChatGPT followed it from the first question to the final yes. In Gemini, only the first round of questions was checked.
 
 ## Limits
 
